@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+# scraper outputs (keep sample_output.* as examples)
+books.csv
+books.json

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "The Grand Design",
+    "price_gbp": 13.76,
+    "rating": 3,
+    "availability": "In stock",
+    "url": "https://books.toscrape.com/catalogue/the-grand-design_405/index.html"
+  },
+  {
+    "title": "Sapiens: A Brief History of Humankind",
+    "price_gbp": 54.23,
+    "rating": 5,
+    "availability": "In stock",
+    "url": "https://books.toscrape.com/catalogue/sapiens_87/index.html"
+  },
+  {
+    "title": "Nineteen Eighty-Four",
+    "price_gbp": 19.99,
+    "rating": 1,
+    "availability": "In stock",
+    "url": "https://books.toscrape.com/catalogue/1984_82/index.html"
+  }
+]
